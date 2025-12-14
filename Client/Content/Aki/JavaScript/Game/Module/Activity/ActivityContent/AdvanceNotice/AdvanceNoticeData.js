@@ -1,0 +1,3 @@
+
+"use strict";Object.defineProperty(exports,"__esModule",{value:!0}),exports.AdvanceNoticeData=void 0;const MathUtils_1=require("../../../../../Core/Utils/MathUtils"),ActivityData_1=require("../../ActivityData");class AdvanceNoticeData extends ActivityData_1.ActivityBaseData{constructor(){super(...arguments),this.xC=!1,this.DEm=0}PhraseEx(t){t=t.U_m;t?(this.xC=t.mJc,this.DEm=MathUtils_1.MathUtils.LongToNumber(t.SMm)):(this.xC=!1,this.DEm=0)}GetIsShow(){return this.xC}CheckIfInShowTime(){return this.xC&&super.CheckIfInShowTime()}GetUnlockTimeStamp(){return this.DEm}}exports.AdvanceNoticeData=AdvanceNoticeData;
+//# sourceMappingURL=AdvanceNoticeData.js.map

@@ -1,0 +1,3 @@
+
+"use strict";Object.defineProperty(exports,"__esModule",{value:!0}),exports.PlayRateStruct=exports.TransitStruct=void 0;class TransitStruct{constructor(t=0,s=void 0,i=void 0,o=void 0,h=!1,r=void 0){this.TransitType=0,this.Duration=void 0,this.TransitFadeIn=void 0,this.TransitFadeOut=void 0,this.IsValid=void 0,this.Mask=void 0,this.TransitType=t,this.Duration=s,this.TransitFadeIn=i,this.TransitFadeOut=o,this.IsValid=h,this.Mask=r}}exports.TransitStruct=TransitStruct;class PlayRateStruct{constructor(t=1,s=0,i=0,o=0){this.PlayRateAbs=t,this.EaseType=s,this.EaseDuration=i,this.EaseExponent=o}}exports.PlayRateStruct=PlayRateStruct;
+//# sourceMappingURL=RefCompDefine.js.map
